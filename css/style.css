@@ -694,3 +694,40 @@ h1, h2, h3 {
   margin-top: 0.25rem;
   flex-shrink: 0;
 }
+
+/* ==========================================
+   P13 - ASYNC CATALOG STATUS
+========================================== */
+
+.catalog-status {
+  margin: 0.35rem 0;
+  font-weight: 700;
+}
+
+.catalog-status.loading {
+  color: #92400e;
+}
+
+.catalog-status.success {
+  color: #166534;
+}
+
+.catalog-status.error {
+  color: #991b1b;
+}
+
+#produk-ringkasan {
+  margin: 0.35rem 0;
+  color: var(--color-muted, #64748b);
+}
+
+#produk-unggulan {
+  margin: 0.35rem 0;
+  font-weight: 700;
+  color: var(--color-primary, #6f3b1f);
+}
+
+.js-product-grid[aria-busy="true"] {
+  opacity: 0.65;
+  transition: opacity 0.2s ease;
+}

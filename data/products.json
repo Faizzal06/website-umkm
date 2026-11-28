@@ -1,0 +1,47 @@
+[
+  {
+    "id": "arabika-gayo-premium",
+    "name": "Arabika Gayo Premium",
+    "category": "Kopi",
+    "price": 85000,
+    "stock": 12,
+    "featured": true,
+    "description": "Single origin dataran tinggi Aceh, aroma floral dengan keasaman cerah."
+  },
+  {
+    "id": "robusta-temanggung",
+    "name": "Robusta Temanggung",
+    "category": "Kopi",
+    "price": 65000,
+    "stock": 4,
+    "featured": false,
+    "description": "Body tebal dan aftertaste cokelat pahit, cocok untuk espresso."
+  },
+  {
+    "id": "paket-seduh-rumahan",
+    "name": "Paket Seduh Rumahan",
+    "category": "Bundling",
+    "price": 125000,
+    "stock": 0,
+    "featured": true,
+    "description": "Biji 250 gram, paper filter, dan panduan seduh untuk pemula."
+  },
+  {
+    "id": "cold-brew-aren",
+    "name": "Cold Brew Aren",
+    "category": "Minuman",
+    "price": 22000,
+    "stock": 8,
+    "featured": false,
+    "description": "Diseduh dingin selama 12 jam dengan pemanis gula aren cair."
+  },
+  {
+    "id": "cookies-chocolate-chip",
+    "name": "Cookies Chocolate Chip",
+    "category": "Camilan",
+    "price": 15000,
+    "stock": 3,
+    "featured": false,
+    "description": "Camilan renyah pendamping kopi, dipanggang setiap pagi."
+  }
+]

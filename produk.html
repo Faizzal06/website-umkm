@@ -36,18 +36,19 @@
       <div class="section-heading">
         <p class="eyebrow">Katalog</p>
         <h2 id="produk-title">Produk Unggulan UMKM</h2>
-                <p id="produk-status" class="produk-status" aria-live="polite">Produk belum dimuat.</p>
+        <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
+        <p id="produk-ringkasan">Menunggu data produk.</p>
+        <p id="produk-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
       </div>
-
       <div class="filter-bar" role="group" aria-label="Filter kategori produk">
         <button type="button" class="filter-button is-active" data-filter="Semua" aria-pressed="true">Semua</button>
         <button type="button" class="filter-button" data-filter="Kopi" aria-pressed="false">Kopi</button>
         <button type="button" class="filter-button" data-filter="Bundling" aria-pressed="false">Bundling</button>
         <button type="button" class="filter-button" data-filter="Minuman" aria-pressed="false">Minuman</button>
         <button type="button" class="filter-button" data-filter="Camilan" aria-pressed="false">Camilan</button>
+        <button type="button" class="filter-button" data-filter="Merchandise" aria-pressed="false">Merchandise</button>
       </div>
-
-      <div id="produk-grid" class="product-grid" aria-live="polite"></div>
+      <div id="produk-dinamis" class="product-grid js-product-grid" aria-live="polite"></div>
     </section>
     <section aria-labelledby="produk-pilihan-title">
       <h2 id="produk-pilihan-title">Produk Pilihan</h2>
@@ -218,6 +219,7 @@
     <p>&copy; 2026 Nusantara Lestari Coffee. All rights reserved.</p>
   </footer>
   <script src="js/app.js" defer></script>
+  <script type="module" src="js/catalog-api.js"></script>
 </body>
 
 </html>
